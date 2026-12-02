@@ -20,7 +20,9 @@
         <div class="sidebar-menu">
             <p class="menu-title" id="m-cate-title">Kategoriyalar</p>
             <div class="sub-menu">
-                <div class="menu-item" onclick="jumpToBookIndex(0)"><i class="fa-solid fa-star-of-life"></i> EASY WAY: Starter</div>
+                <div class="menu-item" onclick="jumpToBookIndex(0)">
+    <i class="fa-solid fa-star-of-life"></i> EASY WAY Books
+</div>
                 <div class="menu-item" onclick="jumpToBookIndex(1)"><i class="fa-solid fa-book"></i> Essential Words</div>
                 <div class="menu-item" style="display: none;" onclick="jumpToBookIndex(7)"><i class="fa-solid fa-graduation-cap"></i> Solution Books</div>
                 <div class="menu-item" onclick="jumpToBookIndex(12)"><i class="fa-solid fa-book-open"></i> Read and Understand</div>
@@ -79,12 +81,61 @@
         <div class="cat-carousel-wrapper">
             <button class="cat-nav-btn prev" onclick="moveCat('ewaySlider', -1)"><i class="fa-solid fa-angle-left"></i></button>
             <div class="cat-books-slider" id="ewaySlider">
-                <div class="book-card" style="width: 160px; flex-shrink: 0;">
-                    <img src="eway1.jpg" class="book-img" alt="EASY WAY Starter">
-                    <div class="book-title" id="t-book-17">EASY WAY: Starter</div>
-                    <div class="book-price" id="p-price-17">💰 11,800 so'm</div>
-                    <button class="book-btn" id="btn-read-17">...</button>
-                </div>
+                <!-- 1. EASY WAY STARTER -->
+<div class="book-card" style="width:160px; flex-shrink:0;">
+    <img src="eway1.jpg" class="book-img" alt="EASY WAY Starter">
+    <div class="book-title" id="t-book-17">EASY WAY: Starter</div>
+    <div class="book-price" id="p-price-17">...</div>
+    <button class="book-btn" id="btn-read-17">...</button>
+</div>
+
+<!-- 2. EASY WAY BEGINNER -->
+<div class="book-card" style="width:160px; flex-shrink:0;">
+    <img src="eway2.jpg" class="book-img" alt="EASY WAY Beginner">
+    <div class="book-title" id="t-book-18">EASY WAY: Beginner</div>
+    <div class="book-price" id="p-price-18">...</div>
+    <button class="book-btn" id="btn-read-18">...</button>
+</div>
+
+<!-- 3. ELEMENTARY -->
+<div class="book-card" style="display:none; width:160px; flex-shrink:0;">
+    <img src="eway3.jpg" class="book-img" alt="EASY WAY Elementary">
+    <div class="book-title" id="t-book-19">EASY WAY: Elementary</div>
+    <div class="book-price" id="p-price-19">...</div>
+    <button class="book-btn" id="btn-read-19">...</button>
+</div>
+
+<!-- 4. PRE-INTERMEDIATE -->
+<div class="book-card" style="display:none; width:160px; flex-shrink:0;">
+    <img src="eway4.jpg" class="book-img" alt="EASY WAY Pre-Intermediate">
+    <div class="book-title" id="t-book-20">EASY WAY: Pre-Intermediate</div>
+    <div class="book-price" id="p-price-20">...</div>
+    <button class="book-btn" id="btn-read-20">...</button>
+</div>
+
+<!-- 5. INTERMEDIATE -->
+<div class="book-card" style="display:none; width:160px; flex-shrink:0;">
+    <img src="eway5.jpg" class="book-img" alt="EASY WAY Intermediate">
+    <div class="book-title" id="t-book-21">EASY WAY: Intermediate</div>
+    <div class="book-price" id="p-price-21">...</div>
+    <button class="book-btn" id="btn-read-21">...</button>
+</div>
+
+<!-- 6. UPPER-INTERMEDIATE -->
+<div class="book-card" style="display:none; width:160px; flex-shrink:0;">
+    <img src="eway6.jpg" class="book-img" alt="EASY WAY Upper-Intermediate">
+    <div class="book-title" id="t-book-22">EASY WAY: Upper-Intermediate</div>
+    <div class="book-price" id="p-price-22">...</div>
+    <button class="book-btn" id="btn-read-22">...</button>
+</div>
+
+<!-- 7. ADVANCED -->
+<div class="book-card" style="display:none; width:160px; flex-shrink:0;">
+    <img src="eway7.jpg" class="book-img" alt="EASY WAY Advanced">
+    <div class="book-title" id="t-book-23">EASY WAY: Advanced</div>
+    <div class="book-price" id="p-price-23">...</div>
+    <button class="book-btn" id="btn-read-23">...</button>
+</div>
             </div>
             <button class="cat-nav-btn next" onclick="moveCat('ewaySlider', 1)"><i class="fa-solid fa-angle-right"></i></button>
         </div>
@@ -196,7 +247,7 @@
     <script>
         let currentLang = 'uz';
         let currentBookIndex = 0;
-        const totalBooksCount = 17;
+        const totalBooksCount = 23;
         let activeRedirectUrl = "";
 
         const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
@@ -213,6 +264,87 @@
 
         const booksData = [
  { id: 17, code: "eway1", nameUz: "EASY WAY: Starter", nameEn: "EASY WAY: Starter", priceUz: "💰 11,800 so'm / 35 kun", priceEn: "💰 $ 1 / 35 days", path: "chapters.html?book=eway1", link: "https://t.me/Payment_managerbot?start=EASY_WAY_Starter" },
+    // ===================================
+// EASY WAY BOOKS
+// ===================================
+
+// 2. BEGINNER
+{
+    id: 18,
+    code: "eway2",
+    status: "soon",
+    nameUz: "EASY WAY: Beginner",
+    nameEn: "EASY WAY: Beginner",
+    priceUz: "Tez orada",
+    priceEn: "Coming soon",
+    path: "chapters.html?book=eway2",
+    link: "https://t.me/Payment_managerbot?start=EASY_WAY_Beginner"
+},
+
+// 3. ELEMENTARY
+{
+    id: 19,
+    code: "eway3",
+    status: "soon",
+    nameUz: "EASY WAY: Elementary",
+    nameEn: "EASY WAY: Elementary",
+    priceUz: "Tez orada",
+    priceEn: "Coming soon",
+    path: "chapters.html?book=eway3",
+    link: "https://t.me/Payment_managerbot?start=EASY_WAY_Elementary"
+},
+
+// 4. PRE-INTERMEDIATE
+{
+    id: 20,
+    code: "eway4",
+    status: "soon",
+    nameUz: "EASY WAY: Pre-Intermediate",
+    nameEn: "EASY WAY: Pre-Intermediate",
+    priceUz: "Tez orada",
+    priceEn: "Coming soon",
+    path: "chapters.html?book=eway4",
+    link: "https://t.me/Payment_managerbot?start=EASY_WAY_Pre_Intermediate"
+},
+
+// 5. INTERMEDIATE
+{
+    id: 21,
+    code: "eway5",
+    status: "soon",
+    nameUz: "EASY WAY: Intermediate",
+    nameEn: "EASY WAY: Intermediate",
+    priceUz: "Tez orada",
+    priceEn: "Coming soon",
+    path: "chapters.html?book=eway5",
+    link: "https://t.me/Payment_managerbot?start=EASY_WAY_Intermediate"
+},
+
+// 6. UPPER-INTERMEDIATE
+{
+    id: 22,
+    code: "eway6",
+    status: "soon",
+    nameUz: "EASY WAY: Upper-Intermediate",
+    nameEn: "EASY WAY: Upper-Intermediate",
+    priceUz: "Tez orada",
+    priceEn: "Coming soon",
+    path: "chapters.html?book=eway6",
+    link: "https://t.me/Payment_managerbot?start=EASY_WAY_Upper_Intermediate"
+},
+
+// 7. ADVANCED
+{
+    id: 23,
+    code: "eway7",
+    status: "soon",
+    nameUz: "EASY WAY: Advanced",
+    nameEn: "EASY WAY: Advanced",
+    priceUz: "Tez orada",
+    priceEn: "Coming soon",
+    path: "chapters.html?book=eway7",
+    link: "https://t.me/Payment_managerbot?start=EASY_WAY_Advanced"
+},
     { id: 1, code: "ess1", nameUz: "Essential English Words 1", nameEn: "Essential English Words 1", priceUz: "💰 11,800 so'm / 3 oy", priceEn: "💰 $ 1 / 3 month", path: "chapters.html?book=ess1", link: "https://t.me/Payment_managerbot?start=Essential_English_Words_1" },
     { id: 2, code: "ess2", nameUz: "Essential English Words 2", nameEn: "Essential English Words 2", priceUz: "💰 11,800 so'm / 3 oy", priceEn: "💰 $ 1 / 3 months", path: "chapters.html?book=ess2", link: "https://t.me/Payment_managerbot?start=Essential_English_Words_2" },
     { id: 3, code: "ess3", nameUz: "Essential English Words 3", nameEn: "Essential English Words 3", priceUz: "💰 11,800 so'm / 3 oy", priceEn: "💰 $ 1 / 3 months", path: "chapters.html?book=ess3", link: "https://t.me/Payment_managerbot?start=Essential_English_Words_3" },
