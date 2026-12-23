@@ -451,3 +451,6 @@ body {
   .yf-detail-status{display:none}
   .yf-leaderboard-table{font-size:12px}
 }
+
+/* LAVA PARKOUR */
+.parkour-g-btn { color: #c0392b; border-color: #c0392b; box-shadow: 0 3px 0 #c0392b; }
