@@ -4,10 +4,16 @@
 // false = kitob ochiq qoladi, "Bonus hisobdasiz" deb turadi (o'zingiz o'chirasiz)
 // true  = kitob avtomatik yopiladi
 const AVTO_YOPISH = false;
-const OBUNA_KUNI = 35;
+const OBUNA_KUNI = 35;   // jadvalda yo'q kitoblar uchun
+
+// Har bir kitobning obuna muddati (kun). Raqamlarni o'zingizga moslang.
+const KITOB_KUNI = {
+    eway1: 35, eway2: 35,
+    ess1: 35, ess2: 35, ess3: 35, ess4: 35, ess5: 35, ess6: 35
+};
 
 // ===== OBUNACHILAR: faqat shu yerni tahrirlaysiz =====
-// boshlandi: "2026-12-24"        -> 35 kun o'zi hisoblanadi
+// boshlandi: "2026-12-24"        -> har bir kitob muddati jadvaldan olinadi
 // tugaydi:   "2027-01-10"        -> shu kun oxirigacha
 // tugaydi:   "2027-01-10 18:00"  -> aniq soatgacha (Toshkent vaqti)
 // Sanalarni har doim shu ko'rinishda yozing: YIL-OY-KUN
@@ -25,13 +31,13 @@ const obunalar = {
 };
 
 // ===== PASTDAGI KODGA TEGMANG =====
-function tugashVaqti(o) {
+function tugashVaqti(o, kod) {
     const matn = o.tugaydi || o.boshlandi;
     if (!matn) return NaN;
     const [sana, soat] = matn.trim().split(" ");
     const vaqt = soat || (o.tugaydi ? "23:59" : "00:00");
     const t = new Date(sana + "T" + vaqt + ":00+05:00").getTime();
-    return o.tugaydi ? t : t + OBUNA_KUNI * 86400000;
+    return o.tugaydi ? t : t + (KITOB_KUNI[kod] || OBUNA_KUNI) * 86400000;
 }
 
 // { userId: { kitobKodi: tugashVaqti } }
@@ -42,9 +48,9 @@ const premiumUsers = {};
 Object.keys(obunalar).forEach(function (id) {
     muddatlar[id] = {};
     obunalar[id].forEach(function (o) {
-        const t = tugashVaqti(o);
-        if (isNaN(t)) { console.error("users.js: sana xato, ID " + id); return; }
         o.kitoblar.forEach(function (kod) {
+            const t = tugashVaqti(o, kod);
+            if (isNaN(t)) { console.error("users.js: sana xato, ID " + id); return; }
             // Qayta sotib olsa, eng kech tugaydigan muddat olinadi
             muddatlar[id][kod] = Math.max(t, muddatlar[id][kod] || 0);
         });
