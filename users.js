@@ -25,7 +25,7 @@ const obunalar = {
         { tugaydi: "2026-12-25 23:36", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ],
     "7363384471": [
-        { boshlandi: "2026-12-24", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
+        { tugaydi: "2026-12-25 23:42", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ]
     // Yangi xaridorni shu yerga qo'shasiz (oldingi qatordan keyin vergul qo'ying)
 };
