@@ -3,7 +3,7 @@
 // Muddat tugaganda nima bo'lsin?
 // false = kitob ochiq qoladi, "Bonus hisobdasiz" deb turadi (o'zingiz o'chirasiz)
 // true  = kitob avtomatik yopiladi
-const AVTO_YOPISH = false;
+const AVTO_YOPISH = true;
 const OBUNA_KUNI = 35;   // jadvalda yo'q kitoblar uchun
 
 // Har bir kitobning obuna muddati (kun). Raqamlarni o'zingizga moslang.
@@ -22,7 +22,7 @@ const obunalar = {
         { boshlandi: "2026-12-24", kitoblar: ["eway1", "eway2", "ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ],
     "1219146340": [
-        { tugaydi: "2026-12-25 23:31", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
+        { tugaydi: "2026-12-25 23:36", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ],
     "7363384471": [
         { boshlandi: "2026-12-24", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
