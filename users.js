@@ -22,10 +22,10 @@ const obunalar = {
         { boshlandi: "2026-12-24", kitoblar: ["eway1", "eway2", "ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ],
     "1219146340": [
-        { tugaydi: "2026-12-25 23:36", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
+        { boshland: "2026-12-25 23:36", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ],
     "7363384471": [
-        { tugaydi: "2026-12-25 23:42", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
+        { boshlandi: "2026-11-21 08:53", kitoblar: ["ess1", "ess2", "ess3", "ess4", "ess5", "ess6"] }
     ]
     // Yangi xaridorni shu yerga qo'shasiz (oldingi qatordan keyin vergul qo'ying)
 };
